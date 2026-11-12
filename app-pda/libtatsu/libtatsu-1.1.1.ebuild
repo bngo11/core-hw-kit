@@ -6,7 +6,7 @@ inherit autotools toolchain-funcs
 
 DESCRIPTION="Library handling the communication with Apple's Tatsu Signing Server (TSS)."
 HOMEPAGE="https://www.libimobiledevice.org/"
-SRC_URI="https://github.com/libimobiledevice/libtatsu/releases/download/1.1.0/libtatsu-1.1.0.tar.bz2 -> libtatsu-1.1.0.tar.bz2"
+SRC_URI="https://github.com/libimobiledevice/libtatsu/releases/download/1.1.1/libtatsu-1.1.1.tar.bz2 -> libtatsu-1.1.1.tar.bz2"
 
 LICENSE="GPL-2 LGPL-2.1"
 SLOT="0"
