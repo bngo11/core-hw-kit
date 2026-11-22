@@ -8,7 +8,7 @@ inherit bash-completion-r1 linux-info meson python-single-r1 vala xdg
 
 DESCRIPTION="Aims to make updating firmware on Linux automatic, safe and reliable"
 HOMEPAGE="https://fwupd.org"
-SRC_URI="https://github.com/fwupd/fwupd/tarball/e0295c60fabe12882c6617a542e5ab1f62e9f7e3 -> fwupd-2.1.9-e0295c6.tar.gz"
+SRC_URI="https://github.com/fwupd/fwupd/tarball/7283cbf5af11a3c76b7979f02010547e7c802363 -> fwupd-2.1.10-7283cbf.tar.gz"
 
 LICENSE="LGPL-2.1+"
 SLOT="0"

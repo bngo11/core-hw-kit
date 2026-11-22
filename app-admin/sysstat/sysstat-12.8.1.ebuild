@@ -5,7 +5,7 @@ inherit eutils flag-o-matic systemd toolchain-funcs
 
 DESCRIPTION="System performance tools for Linux"
 HOMEPAGE="http://pagesperso-orange.fr/sebastien.godard/"
-SRC_URI="https://github.com/sysstat/sysstat/tarball/ffabe8175aa9a7aa056380c66ed3648e50c1967d -> sysstat-12.8.0-ffabe81.tar.gz"
+SRC_URI="https://github.com/sysstat/sysstat/tarball/a0929c04249a015a924399e87a3fd06045d81846 -> sysstat-12.8.1-a0929c0.tar.gz"
 
 LICENSE="GPL-2"
 SLOT="0"

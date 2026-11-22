@@ -6,7 +6,7 @@ inherit autotools bash-completion-r1 desktop flag-o-matic toolchain-funcs
 
 DESCRIPTION="Displays the hardware topology in convenient formats"
 HOMEPAGE="https://www.open-mpi.org/projects/hwloc/"
-SRC_URI="https://github.com/open-mpi/hwloc/tarball/72405deb7d0cf4282594165e05d6064d9859e4ce -> hwloc-2.15.0-72405de.tar.gz"
+SRC_URI="https://github.com/open-mpi/hwloc/tarball/aecce05376bde5720050f06e0183fd065d37c43b -> hwloc-2.16.0-aecce05.tar.gz"
 
 LICENSE="BSD"
 SLOT="0/15"
