@@ -9,10 +9,10 @@ async def generate(hub, **pkginfo):
 	version = None
 
 	for link in links:
-		href = link.get("href")
-		if href and "download" in href:
-			parts = href.split("/")
-			final_name = parts[-2]
+		title = link.get("title")
+		if title and title.endswith(".tar.gz"):
+			parts = title.split()
+			final_name = parts[-1]
 			version = final_name.split("-", 1)[-1].rstrip(".tar.gz")
 
 			try:
