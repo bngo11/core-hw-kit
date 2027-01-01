@@ -1,0 +1,10 @@
+libimobiledevice:
+  generator: github-1
+  packages:
+    - libimobiledevice:
+        version: 1.3.0_p20240830
+        github:
+          user: libimobiledevice
+          repo: libimobiledevice
+          query: snapshot
+          snapshot: 42f25532bd98a3ffe361e719f9c51fb05573deb3

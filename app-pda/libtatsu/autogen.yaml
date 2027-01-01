@@ -1,0 +1,9 @@
+libplist:
+  generator: github-1
+  packages:
+    - libtatsu:
+        github:
+          user: libimobiledevice
+          repo: libtatsu
+          query: releases
+          tarball: libtatsu-{version}.tar.bz2

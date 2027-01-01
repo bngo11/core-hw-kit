@@ -1,0 +1,10 @@
+usbmuxd:
+  generator: github-1
+  packages:
+    - usbmuxd:
+        version: 1.1.1_p20240830
+        github:
+          user: libimobiledevice
+          repo: usbmuxd
+          query: snapshot
+          snapshot: bc0b91ca856811f4393318dc83db6dc3c1ac326d
