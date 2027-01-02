@@ -2,7 +2,7 @@
 
 EAPI="7"
 
-inherit linux-info systemd toolchain-funcs multilib-minimal
+inherit dinit linux-info systemd toolchain-funcs multilib-minimal
 
 DESCRIPTION="Hardware Monitoring user-space utilities"
 HOMEPAGE="https://hwmon.wiki.kernel.org/ https://github.com/lm-sensors/lm-sensors"
@@ -152,6 +152,7 @@ multilib_src_install() {
 multilib_src_install_all() {
 	newinitd "${FILESDIR}"/lm_sensors.initd lm_sensors
 	newconfd "${FILESDIR}"/lm_sensors.confd lm_sensors
+	dinit_newservice "${FILESDIR}"/lm_sensors.dinit lm_sensors
 	systemd_dounit prog/init/lm_sensors.service
 
 	newinitd "${FILESDIR}"/fancontrol.initd fancontrol
